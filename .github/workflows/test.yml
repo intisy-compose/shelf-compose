@@ -11,8 +11,11 @@ jobs:
     with:
       toolchains: none
 
+  check:
+    uses: intisy-compose/workflows/.github/workflows/check-access.yml@main
+
   promote:
-    needs: test
+    needs: [test, check]
     uses: intisy/workflows/.github/workflows/promote.yml@main
     permissions:
       contents: write
