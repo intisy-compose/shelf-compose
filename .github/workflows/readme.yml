@@ -2,9 +2,9 @@ name: Generate README
 
 on:
   workflow_dispatch:
-  # The merge pushes main with the job token, which never fires a push trigger.
+  # The promotion pushes main with the job token, which never fires a push trigger.
   workflow_run:
-    workflows: [Merge]
+    workflows: [Test]
     types: [completed]
 
 permissions:
