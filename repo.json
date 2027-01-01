@@ -1,0 +1,12 @@
+{
+  "format": 4,
+  "name": "shelf-compose",
+  "description": "Self-hosted shelf.nu asset management in Docker, with its own Supabase (Postgres, Auth, Storage), mail catcher and backups",
+  "topics": [
+    "asset-management",
+    "docker-compose",
+    "self-hosted",
+    "shelf",
+    "supabase"
+  ]
+}
