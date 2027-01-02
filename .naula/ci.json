@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "naula": "776f7425222f552c2ffe655264897df779afb941",
+  "shared": {
+    "stack": {
+      "id": "git:4e07902338e7da5ec4a52f5242ca08215403b50e",
+      "at": [
+        {
+          "url": "https://github.com/intisy-compose/workflows.git",
+          "number": "github:1424802564"
+        }
+      ],
+      "commit": "77b29a75cf33092162aa2257fda3e565df16d77f",
+      "path": "shared/stack.json"
+    },
+    "readme": {
+      "id": "git:66ee60af47df55119f00b9c1179a15c424cda79a",
+      "at": [
+        {
+          "url": "https://github.com/intisy/workflows.git",
+          "number": "github:845030083"
+        }
+      ],
+      "commit": "6fbc6061399ac70a87f6a2bbf554bc8e15f312a9",
+      "path": "shared/readme.json"
+    }
+  }
+}
