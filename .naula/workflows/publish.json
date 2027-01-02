@@ -1,0 +1,29 @@
+{
+  "jobs": {
+    "promote": {
+      "on": {
+        "push": [
+          "development"
+        ]
+      },
+      "needs": [
+        "stack"
+      ],
+      "does": "promote"
+    },
+    "readme": {
+      "on": {
+        "push": [
+          "development"
+        ]
+      },
+      "needs": [
+        "promote"
+      ],
+      "use": "readme",
+      "with": {
+        "repository": "intisy-compose/shelf-compose"
+      }
+    }
+  }
+}

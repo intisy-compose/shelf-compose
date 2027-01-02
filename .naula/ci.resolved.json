@@ -1,16 +1,7 @@
 {
   "format": 1,
-  "from": "4ee48c46fc7c1a6c37a5a39337ee46eb26a1791713d3ff1bf2087cf4ae675103",
+  "from": "72629f13b949f62b8ce66ad2413860c0f3e5d7883cc35da978c8d986648f96f5",
   "jobs": {
-    "stack": {
-      "run": [
-        ["cmake","-P",{"source":"shared/stack.cmake"},"shelf-compose"]
-      ],
-      "minutes": 15,
-      "tools": {
-        "cmake": "4.4.4"
-      }
-    },
     "readme": {
       "run": [
         ["node",{"source":".github/actions/generate-readme/generate-readme.ts"},"--offline","--repository","intisy-compose/shelf-compose","--output","README.md"]
@@ -21,6 +12,15 @@
       "minutes": 10,
       "tools": {
         "node": "24.23.0"
+      }
+    },
+    "stack": {
+      "run": [
+        ["cmake","-P",{"source":"shared/stack.cmake"},"shelf-compose"]
+      ],
+      "minutes": 15,
+      "tools": {
+        "cmake": "4.4.4"
       }
     }
   }
