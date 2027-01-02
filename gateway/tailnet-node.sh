@@ -1,5 +1,5 @@
 #!/bin/bash
-# The shared gateway from intisy-compose/workflows gateway/, vendored byte for byte. Sourced by a
+# The shared gateway from gateway/ of the org's workflows repo, vendored byte for byte. Sourced by a
 # stack's docker-compose.sh, whose delete removes the stack's node from the tailnet with it. The
 # PowerShell twin is tailnet-node.ps1, with the same messages.
 

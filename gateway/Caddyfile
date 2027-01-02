@@ -1,4 +1,4 @@
-# The shared gateway from intisy-compose/workflows gateway/, vendored byte for byte; a stack's own
+# The shared gateway from gateway/ of the org's workflows repo, vendored byte for byte; a stack's own
 # sites live in sites.caddy. tailscale shares this container's network namespace, and certificates
 # for the ts.net name come from tailscaled over its socket, never from a public CA.
 # TAILNET_PROXY_PROTOCOL=require makes :443 read the caller's tailnet address from a PROXY protocol

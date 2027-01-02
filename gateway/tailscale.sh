@@ -1,5 +1,5 @@
 #!/bin/sh
-# The shared gateway from intisy-compose/workflows gateway/, vendored byte for byte. Writes the serve
+# The shared gateway from gateway/ of the org's workflows repo, vendored byte for byte. Writes the serve
 # config tailscale reads from the stack's serve.json and, when PUBLIC_ACCESS is on, opens Funnel on
 # every forwarded port Funnel can carry (443, 8443, 10000), then starts tailscale.
 set -eu
