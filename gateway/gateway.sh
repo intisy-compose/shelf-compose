@@ -1,5 +1,5 @@
 #!/bin/sh
-# The shared gateway from intisy-compose/workflows gateway/, vendored byte for byte. Starts Caddy with
+# The shared gateway from gateway/ of the org's workflows repo, vendored byte for byte. Starts Caddy with
 # GATEWAY_LOCAL_ADDRESSES set to this namespace's Docker network addresses, which the Caddyfile binds
 # every http://:<port> site to. tailscale in userspace mode hands a tailnet connection to a port its
 # serve config does not forward to 127.0.0.1, so a site that listened there would be on the tailnet.

@@ -1,5 +1,5 @@
 #!/bin/sh
-# The shared gateway from intisy-compose/workflows gateway/, vendored byte for byte.
+# The shared gateway from gateway/ of the org's workflows repo, vendored byte for byte.
 # namespace-address.sh [--single]: prints this network namespace's Docker network IPv4 addresses, space
 # separated, read from /proc so it runs in any image with sh and awk. gateway.sh binds the local sites
 # to them, and an app in the gateway's namespace binds one with --single, which fails unless there is

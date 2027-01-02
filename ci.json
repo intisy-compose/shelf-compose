@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "naula": "22df427e8859a6b6380b928bb471b3c5f4737050",
+  "shared": {
+    "stack": {
+      "id": "git:4e07902338e7da5ec4a52f5242ca08215403b50e",
+      "at": [
+        {
+          "url": "https://github.com/intisy-compose/workflows.git",
+          "number": "github:1424802564"
+        }
+      ],
+      "commit": "77b29a75cf33092162aa2257fda3e565df16d77f",
+      "path": "shared/stack.json"
+    },
+    "readme": {
+      "id": "git:66ee60af47df55119f00b9c1179a15c424cda79a",
+      "at": [
+        {
+          "url": "https://github.com/intisy/workflows.git",
+          "number": "github:845030083"
+        }
+      ],
+      "commit": "2daa7eb9529f2a94533b005a17d630937652e99a",
+      "path": "shared/readme.json"
+    }
+  },
+  "jobs": {
+    "change": {
+      "on": {
+        "push": [
+          "any"
+        ],
+        "pull": true,
+        "manual": true
+      },
+      "does": "check"
+    },
+    "stack": {
+      "on": {
+        "push": [
+          "any"
+        ],
+        "pull": true,
+        "manual": true
+      },
+      "needs": [
+        "change"
+      ],
+      "use": "stack",
+      "with": {
+        "stack": "shelf-compose"
+      }
+    },
+    "promote": {
+      "on": {
+        "push": [
+          "development"
+        ]
+      },
+      "needs": [
+        "stack"
+      ],
+      "does": "promote"
+    },
+    "readme": {
+      "on": {
+        "push": [
+          "development"
+        ]
+      },
+      "needs": [
+        "promote"
+      ],
+      "use": "readme",
+      "with": {
+        "repository": "intisy-compose/shelf-compose"
+      }
+    }
+  }
+}
